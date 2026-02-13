@@ -1,0 +1,6 @@
+@AppsSquareTask_HostAddress = http://localhost:5151
+
+GET {{AppsSquareTask_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
